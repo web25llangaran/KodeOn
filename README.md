@@ -17,7 +17,7 @@ Miguel Altuna LHII, WAG2, 2. erronka
 ## 1. Sarrera
 Repositorio honetan **Pisukide**, Miguel Altuna LHII ikastetxeko WAG2 2. erronka jaso da.
 
-- **Egilea:** Leire Langaran Galdos WAG2
+- **Egilea:** Leire Langaran Galdos, WAG2
 
 - **Egoera:** Sprint 0, aurreproiektua
 
@@ -46,7 +46,7 @@ Helburua, pisu partekatu baten kudeaketa integralerako plataforma bakar ta bater
 - **Pisukideapp:** Laravel, React, MySQL
 - **Odoo:** Odoo19, PostgrSQL
 - **Hedapena:** AWS
-- **Orokorrean:** Docker, GitHub, Git, Figma, AA (Claude)
+- **Orokorrak:** Docker, GitHub, Git, Figma, AA (Claude)
 
 <br>
 
