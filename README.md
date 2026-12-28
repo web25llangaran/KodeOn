@@ -5,12 +5,11 @@ Miguel Altuna LHII, WAG2, 2. erronka
 
 ## Aurkibidea
 1. [Sarrera](#1-sarrera)
-2. [Testu ingurua](#2-testu-ingurua)
-3. [Burututako lana](#3-burututako-lana)
-4. [Erabilitako teknologia](#4-erabilitako-teknologia)
+2. [Testuingurua](#2-testuingurua)
+3. [Burutuko den lana](#3-burutuko-den-lana)
+4. [Erabilitako teknologiak](#4-erabilitako-teknologiak)
 5. [Esteka azkarrak](#5-esteka-azkarrak)
-6. [Dokumentazioa](#6-dokumentazioa)      
-   4.1. [Mobila](#41-mobila)<br>
+6. [Dokumentazioa](#6-dokumentazioa)
 
 <br>
 
@@ -27,24 +26,24 @@ Erronkak martxan dirauen artean dokumentazio hau bizirik egongo da.
 
 <br>
 
-## 2. Testu ingurua
+## 2. Testuingurua
 Erronka honetan, enpresa bat sortuko da, non, unibertsitateko ikasleen artean antzeman den behar izan zehatz bati erantzungo dion.
 
-Helburua, pisu partekatu baten kudeaketa integralerako plataforma bakar ta bateratu bat diseinatze eta garatze da: erabiltzaileei zereginak, ordainketak, erosketak edo bestelako gastuak modu intuitibo eta argian kontrolatzeko aukera emango dien web aplikazioa.
+Helburua, pisu partekatu baten kudeaketa integralerako plataforma bakar eta bateratu bat diseinatzea eta garatzea da: erabiltzaileei zereginak, ordainketak, erosketak edo bestelako gastuak modu intuitibo eta argian kontrolatzeko aukera emango dien web aplikazioa.
 
 <br>
 
-## 3. Burututako lana
+## 3. Burutuko den lana
 
 - **Enpresa sorrera:** KodeOn 
-- **Web appa:** pidukideapp
-- **Odoo:** KodeON-entzat kudeaketa gunea eta "Pisukide bila" webgunea
+- **Web appa:** Pisukideapp
+- **Odoo:** KodeOn-entzat kudeaketa gunea eta "Pisukide bila" webgunea
 
 <br>
 
 ## 4. Erabilitako teknologiak
 - **Pisukideapp:** Laravel, React, MySQL
-- **Odoo:** Odoo19, PostgrSQL
+- **Odoo:** Odoo 19, PostgreSQL
 - **Hedapena:** AWS
 - **Orokorrak:** Docker, GitHub, Git, Figma, AA (Claude)
 
