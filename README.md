@@ -7,7 +7,7 @@ Miguel Altuna LHII, WAG2, 2. erronka
 1. [Sarrera](#1-sarrera)
 2. [Testuingurua](#2-testuingurua)
 3. [Burutuko den lana](#3-burutuko-den-lana)
-4. [Erabilitako teknologiak](#4-erabilitako-teknologiak)
+4. [Erabiliko diren teknologiak](#4-erabiliko-diren-teknologiak)
 5. [Esteka azkarrak](#5-esteka-azkarrak)
 6. [Dokumentazioa](#6-dokumentazioa)
 
@@ -41,7 +41,7 @@ Helburua, pisu partekatu baten kudeaketa integralerako plataforma bakar eta bate
 
 <br>
 
-## 4. Erabilitako teknologiak
+## 4. Erabiliko diren teknologiak
 - **Pisukideapp:** Laravel, React, MySQL
 - **Odoo:** Odoo 19, PostgreSQL
 - **Hedapena:** AWS
