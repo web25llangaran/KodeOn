@@ -1,6 +1,8 @@
 # KodeOn - Pisukide
 Miguel Altuna LHII 2. erronka
+
 <br>
+
 ## Aurkibidea
 1. [Sarrera](#1-sarrera)
 2. [Testu ingurua](#2-testu-ingurua)
@@ -10,10 +12,12 @@ Miguel Altuna LHII 2. erronka
 6. [Dokumentazioa](#6-dokumentazioa)      
    4.1. [Mobila](#41-mobila)<br>
 
+<br>
+
 ## 1. Sarrera
-Repositorio honetan **Pisukide**, Miguel Altuna LHII ikastetxeko WAG2 2. erronka jaso da.
-**Egilea:** Leire Langaran Galdos WAG2
-**Egoera:** Sprint 0, aurreproiektua
+Repositorio honetan **Pisukide**, Miguel Altuna LHII ikastetxeko WAG2 2. erronka jaso da. <br>
+**Egilea:** Leire Langaran Galdos WAG2 <br>
+**Egoera:** Sprint 0, aurreproiektua <br>
 Dokumentu honetan berriz, proiektuari buruzko informazio orokorra jaso da, unean uneko informazioa jasoaz.
 Erronkak martxan dirauen artean dokumentazio hau bizirik egongo da.
 
