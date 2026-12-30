@@ -45,26 +45,28 @@ Ondorengo irudietan jaso da webguneak izango duen eskema, bertan ez dira kontuta
 
 Mobileko krokisa burutzen erabilgarritasuna eta irisgarritasuna izan dira kontutan. Hamburger menuaz gain, botoi handiak erabiliz.
 
-Mobile prototipoa orri nagusiarentzat:
+Mobile krokisak orri nagusia, nire pisua eta zereginak orrientzat:
 
-![Mobile prototipoa, orri nagusia](../irudiak/Krokisa/MobilKrokisak-OrriNagusia.jpg)
+![Mobile prototipoa, 3 orri](../irudiak/Krokisa/MobilKrokisak.png)
 
-Mobile prototipoa nire pisua eta zereginak orrientzat:
 
-![Mobile prototipoa, katu fitxa eta alerta formularioa](../irudiak/Krokisa/MobilKrokisak-OrriNagusia.jpg)
 
 ### 3.2. Eskritorioa
 
 Eskritorioan pantaila zabalera aprobetxatzen da. Ematen den informazioa errepikakorra izan ez dadin zainduz.
-Orri guztietan goiburu bera definitu da, logoa, menua -hau ez da agertuko erregistrorik gabe-, erregistro aukerak ezarriz. Footerra ere berdina izango da orri guztietan.
+Orri guztietan goiburu bera definitu da, logoa, menua -hau ez da agertuko erregistrorik gabe- eta erregistro aukerak ezarriz. Footerra ere berdina izango da orri guztietan.
 
-Eskritorio prototipoa, hasiera:
+Eskritorio krokisa, hasiera:
 
-![Eskritorio prototipoa, hasiera]()
+![Eskritorio krokisa, hasiera](../irudiak/Krokisa/Eskritorioa-Orrinagusia.png)
 
-Eskritorio prototipoa, adopzioa:
+Eskritorio krokisa, nire pisua orria:
 
-![Eskritorio prototipoa, adopzioa]()
+![Eskritorio krokisa, nire pisua](../irudiak/Krokisa/Eskritorioa-Nirepisuaorria.png)
+
+Eskritorio krokisa, zereginak:
+
+![Eskritorio krokisa, zereginak](../irudiak/Krokisa/Eskritorioa-Zereginakorria.png)
 
 <br>
 
