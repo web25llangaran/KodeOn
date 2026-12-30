@@ -148,3 +148,133 @@ Paleta [Realtime Colors](https://www.realtimecolors.com/?colors=14192e-ffffff-ff
 | Grisa | Zuria | 6,1:1 |
 | Grisa | Gris argia | 5,7:1 |
 | Gorria | Zuria | 5,4:1 |
+
+### 5.2. Tipografia<br>
+
+Letra-tipo bakarra erabiliko da aplikazio osoan: **Figtree**, Google Fonts-etik hartuta. Forma geometriko eta borobilduak ditu, logoarenaren antzekoak, eta tamaina txikietan ere ondo irakurtzen da.
+
+| Elementua | Tamaina | Lodiera | Lerro-altuera |
+| :--- | :----: | :----: | :----: |
+| **Orriaren izenburua (H1)** | 44px | Bold (700) | 1.15 |
+| **Atalaren izenburua (H2)** | 24px | Bold (700) | 1.3 |
+| **Pisuaren izena** | 20px | Bold (700) | 1.3 |
+| **Txartelen eta zerrendako elementuen izenburua** | 18px | SemiBold (600) | 1.4 |
+| **Sarrerako testua** | 18px | Regular (400) | 1.5 |
+| **Testu-gorputza eta eremuak** | 16px | Regular (400) | 1.5 |
+| **Botoiak** | 16px | SemiBold (600) | 1.2 |
+| **Menua, oineko estekak eta eremuen etiketak** | 14px | SemiBold (600) | 1.5 |
+| **Bigarren mailako datuak** | 14px | Regular (400) | 1.5 |
+| **Egoera-etiketak** | 13px | SemiBold (600) | 1.5 |
+
+**Erabiltzeko irizpideak:**
+
+- **Izenburu nagusia:** H1 bakarra orri bakoitzean, -0,02em-ko letra-tartearekin. Mugikorrean 32px izango ditu.
+- **Zenbatekoak:** SemiBold pisuarekin eta eskuinean lerrokatuta, erraz alderatzeko (adib., 36,00 €).
+- **Datak:** formatu bera zerrenda guztietan: urtea/hilabetea/eguna (adib., 2026/12/29).
+- **Letra larriak:** ez da testu osorik letra larriz idatziko.
+- **Tamaina unitateak:** kodean `rem` erabiliko da, erabiltzaileak nabigatzailean aukeratutako tamaina errespetatzeko.
+
+### 5.3. Ikonoak<br>
+
+Webguneak itxura profesionala, atsegina eta irisgarria izateko, ikonoek irizpide hauek bete behar dituzte:
+
+- **Estilo-koherentzia bateratua:**
+
+   - Webgune osoan ikono-familia bera erabiliko da: **Lucide**.
+
+   - Ertz borobildudun ikonoak erabiliko dira, tipografiarako gomendatutako estiloarekin bat egiteko.
+
+- **Argitasuna eta intuitibotasuna:**
+
+   - Ikonoa berez ulertu behar da.
+
+- **Formatua, SVG nahitaez:**
+
+   - React-en `lucide-react` liburutegiaren bidez txertatuko dira. Kalitaterik galdu gabe handitzen dira, eta kolorea CSS bidez aldatzen da.
+
+**Tamainak:**
+
+| Erabilera | Ikonoa | Kutxa |
+| :--- | :----: | :--- |
+| **Botoien barruan** | 20px × 20px | Botoiarena |
+| **Atalen eta txartelen izenburuetan** | 20px × 20px | 40px × 40px, 12px-ko ertz borobildua |
+| **Zerrendako elementuetan** | 20px × 20px | 40px × 40px, atzealdea #F5F6FA |
+
+- **Kolore-armonia:**
+
+Aurreikusitako paletako tonuak erabiliko dira. Atal nagusien kutxak horiak izango dira (#FFC145). Gainerakoak, zuriak edo gris argiak.
+
+### 5.4. Botoiak<br>
+
+- **Botoi-hierarkia eta koloreak:**
+
+| Botoi mota | Atzealdea | Ertza | Testua | Hover | Erabilera |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Nagusia** | Horia (#FFC145) | Gabe | Tinta (#14192E) | #F5B32E | Orriko ekintza nagusia: «Sartu», «Izena eman», «Gorde aldaketak», «Pisura batu», «Pisua sortu» |
+| **Ertzduna** | Zuria (#FFFFFF) | 1px, tinta | Tinta (#14192E) | #F5F6FA | Bigarren mailako ekintzak: «Saioa hasi», «Kode berria sortu», «Pisuan jarraitu», «Utzi» |
+| **Ertzduna, epela** | Zuria (#FFFFFF) | 1px, tinta | Tinta (#14192E) | #FFF0D2 | Ertzduna bera, hori argiko banden barruan: «Ikusi iragarkiak» |
+| **Ertzik gabea** | Gardena | Gabe | Tinta (#14192E) | #F5F6FA | Zerrendetako ekintzak eta goiburua: editatu, ezabatu, «Profila», «Saioa itxi» |
+| **Suntsitzailea** | Tinta (#14192E) | 1px, tinta | Zuria (#FFFFFF) | #5B6178 | Baieztapen-orrietan bakarrik: «Ezabatu», «Pisutik irten» |
+
+- **Botoien neurri teknikoak:**
+
+| Mota | Altuera | Padding-a | Testu-tamaina |
+| :--- | :----: | :----: | :--- |
+| **Testuduna** | 44px | 16px alboetan | 16px (SemiBold) |
+| **Ikonoa bakarrik** | 44px | 44px × 44px-ko laukia | Testurik gabe |
+
+Botoiaren 44px-ko altuera hatzarekin eroso sakatzeko aukeratu da.
+
+- **Estiloa eta forma:**
+
+   - Ertz borobildua (border-radius): 12px. Goxoagoak eta hurbilagoak dira
+
+
+- **Gehitzeko botoiak:**
+
+   - Elementu berri bat gehitzeko, ikonoa bakarrik duen botoi ertzduna erabiliko da.
+
+   - Ikonoak elementua eta «+» ikurra elkartuko ditu, eta sagua gainean jartzean izena erakutsiko du.
+
+| Ekintza | Ikonoa (Lucide) | `aria-label` |
+| :--- | :--- | :--- |
+| **Zeregina gehitu** | `ListPlus` | Zeregin berria |
+| **Gastua gehitu** | `CirclePlus` | Gastu berria |
+| **Oharra gehitu** | `FilePlus` | Ohar berria |
+| **Pisukidea gonbidatu** | `UserPlus` | Pisukidea gonbidatu |
+
+- **Interaktibitatea:**
+
+   - Hover (sagua gainean dela): atzealdearen kolorea aldatuko da. Ez da itzalik erabiliko.
+
+   - Focus (teklatuarekin): 2px-ko marra tinta kolorekoa, botoitik 2px-ra.
+
+### 5.5. Irudiak<br>
+
+- **Ilustrazioak:** hasierako orrian bakarrik. Lerrokoak, tinta kolorekoak, hori eta berde ukitu txikiekin.
+
+- **Pisuaren argazkia:** karratua, 112px × 112px, 12px-ko ertz borobilduarekin. Argazkirik ez badago, etxe-ikono grisa erakutsiko da #F5F6FA atzealdearen gainean.
+
+- **Iragarkietako argazkiak:** argi naturalekin eta gela osoa erakustea gomendatzen da (hau erabiltzailearen ardura da).
+
+- **Erabilgarritasunari** dagokionez:
+
+   - Argazkiak WebP edo AVIF formatuan emango dira, gehienez 150 KB-koak. Logoa eta ilustrazioak, SVG formatuan.
+
+
+- **Irisgarritasunari** dagokionez:
+
+   - Informazioa ematen duten irudiek deskribapen-testua (`alt`) izango dute (adib., «Ametzola pisuaren argazkia»).
+
+   - Irudi apaingarriek `alt=""` izango dute, pantaila-irakurgailuek ez irakurtzeko.
+
+   - Irudi bakoitzak `width` eta `height` izango ditu, orria kargatzean edukia mugi ez dadin.
+
+<br>
+
+## 6. Prototipoa
+
+Prototipoa Figma.com IAren bidez burutu da, eta ondorengo estekan aurkitzen da: [Figma prototipoa](https://www.figma.com/make/paVRaVaLae6bxmMRm9jpJt/Pisukideapp-Diseinua?p=f&t=L1BIk3Hxt3uOYyCb-0)
+
+<br>
+
