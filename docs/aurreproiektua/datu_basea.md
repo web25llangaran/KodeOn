@@ -48,7 +48,9 @@ Honetan oinarrituz ondorengo eredu relazionala sortu da:
 ## 3. PostgreSQL - Odoo
 Pisukideapp-eko datu basea ez bezala, PostgreSQL datubasea ez da hutsetik hasiko, nahiz eta erregistroak hutsik egon Odoo plataformara egokitutako hainbat taula izango ditu dagoeneko. Eta burutu beharreko lana, hau egokitzea izan da, elkarlan egoki bat emateko bi app-en artean.
 
-Horretarako, adibidez, postgreSQL-eko taula bat egokitu behar izan da: res.partner (kontaktuena). Baita berriak sortu ere, dagokien modeloekin. Detailez definitzen dira diseinu hauek urrengo irudietan.
+Horretarako, adibidez, postgreSQL-eko taula bat egokitu behar izan da, res.partner (kontaktuena), atributu hauek gehituz: pisua_id, rola, pidukidea_da. Baita modulo berriak sortu ere, dagokien modeloekin (datu basean taulak bezela funtzionatuko dutenak).
+
+Detailez definitzen dira diseinu hauek urrengo irudietan.
 
 Odoo plataforman, elkar lanerako sortuko diren moduloak definitzen direneko irudia:
 
@@ -63,6 +65,8 @@ Honetan oinarrituz ondorengo modeloak sortu dira modulo horiekin lanean aritzeko
 <br>
 
 ## 4. Ondorioa
-Beraz bi datu base ezberdinekin arituko gara lanean. Bakoitz bere ezaugarri taula eta atributuekin.
+Beraz bi datu base ezberdinekin arituko gara lanean. Bakoitza bere ezaugarri taula eta atributuekin.
 
-Baina, odoo_id eta egoera bezalako atributu eta garapen egoki bateaz, datuen konsistentzia eta segurtasuna bermatuko dira. 
+Baina, odoo_id, egoera eta pisukidea_da bezalako atributuekin eta garapen egoki bateaz, datuen konsistentzia eta segurtasuna bermatuko dira.
+
+

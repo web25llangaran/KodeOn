@@ -25,7 +25,9 @@
 
 ## 1. Sarrera
 Dokumentu honetan, pisukideapp web app-aren diseinua jaso da.
+
 <br>
+
 Erabiltzaile profilak, krokisak, nabigazioa mapa, prototipoa, erabilgarritasuna eta irisgarritasuna zehaztu dira, mobil first kontuan izanik.
 
 Web app hau, pisu partekatuetan ematen den eguneroko kudeaketa erraztu eta etxebizitzaren funtzionamendu orokorra koordinatzeko sortuko da. Etxeko zereginak antolatu eta gastuak modu garden eta eraginkorrean banatuz.
