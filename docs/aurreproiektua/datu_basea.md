@@ -7,6 +7,7 @@
 1. [Sarrera](#1-sarrera)
 2. [MySQL - pisukideapp](#2-mysql---pisukideapp)
 3. [PostgreSQL - Odoo](#3-postgresql---odoo)
+4. [Ondorioa](#4-ondorioa)
 
 <br>
 
@@ -45,8 +46,7 @@ Honetan oinarrituz ondorengo eredu relazionala sortu da:
 <br>
 
 ## 3. PostgreSQL - Odoo
-
-Pisukideapp-eko datu basea ez bezala, PostgreSQL datubasea ez da hutsetik hasiko, nahiz eta erregistroak hutsik egon Odoo plataformara egokitutako hainbat taula izango ditu dagoeneko. Eta gure lana hau egokitzea izan da elkarlan egoki bat emateko bi app-en artean.
+Pisukideapp-eko datu basea ez bezala, PostgreSQL datubasea ez da hutsetik hasiko, nahiz eta erregistroak hutsik egon Odoo plataformara egokitutako hainbat taula izango ditu dagoeneko. Eta burutu beharreko lana, hau egokitzea izan da, elkarlan egoki bat emateko bi app-en artean.
 
 Horretarako, adibidez, postgreSQL-eko taula bat egokitu behar izan da: res.partner (kontaktuena). Baita berriak sortu ere, dagokien modeloekin. Detailez definitzen dira diseinu hauek urrengo irudietan.
 
@@ -59,3 +59,10 @@ Odoo plataforman, elkar lanerako sortuko diren moduloak definitzen direneko irud
 Honetan oinarrituz ondorengo modeloak sortu dira modulo horiekin lanean aritzeko:
 
 ![Odoo modeloak](../irudiak/DB/OdooModeloak.png)
+
+<br>
+
+## 4. Ondorioa
+Beraz bi datu base ezberdinekin arituko gara lanean. Bakoitz bere ezaugarri taula eta atributuekin.
+
+Baina, odoo_id eta egoera bezalako atributu eta garapen egoki bateaz, datuen konsistentzia eta segurtasuna bermatuko dira. 
