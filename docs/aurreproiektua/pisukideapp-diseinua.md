@@ -17,7 +17,9 @@
    5.4. [Botoiak](#54-botoiak) <br>
    5.5. [Irudiak](#55-irudiak) <br>
 6. [Prototipoa](#6-prototipoa)
-
+7. [Edukien lizentzia](#7-edukien-lizentzia)
+8. [Erabilgarritasuna eta irisgarritasuna](#9-erabilgarritasunaren-eta-irisgarritasuna)
+9. [Bibliografia eta webgrafia](#10-bibliografia-eta-webgrafia)
 
 <br>
 
@@ -236,7 +238,7 @@ Botoiaren 44px-ko altuera hatzarekin eroso sakatzeko aukeratu da.
 
    - Ikonoak elementua eta «+» ikurra elkartuko ditu, eta sagua gainean jartzean izena erakutsiko du.
 
-| Ekintza | Ikonoa (Lucide) | `aria-label` |
+| Ekintza | Ikonoa (Lucide) | Esanahia |
 | :--- | :--- | :--- |
 | **Zeregina gehitu** | `ListPlus` | Zeregin berria |
 | **Gastua gehitu** | `CirclePlus` | Gastu berria |
@@ -278,3 +280,105 @@ Prototipoa Figma.com IAren bidez burutu da, eta ondorengo estekan aurkitzen da: 
 
 <br>
 
+## 7. Edukien lizentzia
+
+Edukien lizentziari dagokionez, ondorengo lerrotan jasota geratzen da erabiliko diren lizentzia iturriak:
+
+- **Tipografia:**
+  
+  Google Fonts erabiliko da letra motentzat. Hau kode irekiko lizentzia da. Dohakoa.
+
+- **Ikonoak:**
+
+  Lucide familia, ISC lizentzia du, software libreko lizentzia bat da. Dohakoa.
+  
+- **Irudiak:**
+
+  Webgune honetarako irudiak erabiltzaileek igotakoak izango dira.
+
+  <br>
+
+## 8. Erabilgarritasuna eta irisgarritasuna
+
+   Pisukideapp web app-a garatzean erabilgarritasuna ardatz nagusietako bat izango da, erabiltzaile-profil anitza (gazteak eta weberako ohitura gutxiko pertsona helduak) kontuan hartuta.
+
+Kontuan hartu beharrekoak:
+
+ISO 9241-11: efikazia (partekatutako pisuen kudeaketa garbia, etxeko lanak banatu eta erregistratu, baita gastuen kudeaketa fidagarri eta samurra), efizientzia (klik eta esfortzu gutxi) eta gogobetetasuna (esperientzia positiboa).
+
+Nielsenen 10 heuristikoak: 
+
+- Egoeraren ikusgarritasuna: Zeregin eta gastu bakoitzak bere egoera erakutxiko du; eginda/egiteko, ordainduta/ordaindu gabe, ...
+
+- Hizkuntza ulergarria: Hitz teknikoak ekidin eta egunerokoak erabiliko dira: Nire pisua, zorrak, pisura batu, ...
+
+- Kontrola eta askatasuna: Zeregin bat editatu edo ezabatzean Utzi botoia, ....
+
+- Koherentzia: Botoi horiak ekintza nagusia adieraziko du beti («Sartu», «Gorde aldaketak»), arkatza beti editatzeko da, ...
+
+- Erabilera malgutasuna: Azken oharrak Nire pisua orrian egongo dira, beste orrira joan beharrik gabe ...
+
+- Erroreen prebentzioa: Ezabatu aurretik, baieztapena eskatuko da, formularioek «(aukerakoa)» eta «Gutxienez 8 karaktere» adierazten dute, ...
+
+- Menuak ikusgai: Sei atal nagusiak beti ikusgai egongo dira goiburuan. Erabiltzaileak ez du gogoratu beharko non dagoen gauza bakoitza.
+
+- Diseinu minimalista: Hondo zuria, hori gutxi eta helburu batekin, eta txartel bakoitzean beharrezko informazioa bakarrik, ...
+
+- Akatsen konponbidea: Zorrak dituenak pisutik irten nahi badu, mezuak arazoa eta irtenbidea emango dizkio: «Pisutik irten aurretik, kitatu zorrak bi noranzkoetan».
+
+   Gaur egunera egokitzeko ere kontutan izan dira:
+   
+- Irisgarritasuna: alt testuak, aria-label atributuak, kontraste nahikoa eta teklatuarekin nabigatzeko aukera.
+  
+- Mobile first eta abiadura: botoi handiak, beheko nabigazio barra iraunkorra, irudi arinak (WebP/AVIF) eta 2 segundo azpiko karga.
+  
+- Irakurketa-ereduak: informazio garrantzitsuena eta ekintza-deiak toki egokian jarriko dira.
+
+Emango diren pausoak:
+
+- Analisi heuristikoa: prototipoa Nielsenen 10 printzipioen arabera berrikusi, eta aurkitutako arazoak zuzendu.
+  
+- Irisgarritasun-berrikuspena kodea garatzean: kontrastea, testu-tamainak eta alt testuak egiaztatu.
+  
+- Irisgarritasuna bermatzeko tresna automatikoen erabilpena:
+
+   - VS Code-n: axe Accessibility Linter, kodea garatu bitartean, idaztean, irisgarritasun akatsak bilatzen ditu.
+
+   - Colour Contrast Analyzer: Estilo gidan aukeratutako koloreen arteko kontrastea nahiko dela ziurtatzeko.
+
+   - Nabigatzaile luzapenak: WAVE, Lighthouse.
+
+- Irisgarritasuna bermatzeko eskuzko frogak burutuko dira txantiloi bat jarraituaz sprint bakoitzaren amaieran:
+
+   - Teklatu proba.
+
+   - Zooma eta reflow.
+
+   - Testu tartea.
+
+   - Irudiak.
+
+   - Egitura.
+
+   - Formularioak.
+
+   - Multimedia eta mugimendua.
+
+   - Hizkuntza, ARIA, egoerak.
+  
+- Hobekuntzak eta berriz probatzea: emaitzen arabera diseinua doitu eta aldaketak berrikusi.
+
+<br>
+
+## 9. Bibliografia eta webgrafia
+
+Pisukideapp webgunearen diseinua burutzerako orduan, ondorengo iturriak kontsultatu dira:
+
+- Erabilgarritasuna, diseinu-printzipioak, irisgarritasuna, estilo-gida, tipografia eta baliabide teknikoak:
+
+   - Miguel Altuna Lanbide Heziketa (2026-2027) ikasmateriala.
+   - Tipografia: [Google Fonts](https://fonts.google.com/)
+   - Koloreak: [Realtimecolors](https://www.realtimecolors.com/)
+   - Ikonoak: [Lucide Icons](https://lucide.dev/icons/)
+   - [IA Figma](https://www.figma.com/)
+   - [IA Claude](https://claude.ai/)
