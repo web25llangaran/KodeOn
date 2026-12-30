@@ -18,7 +18,7 @@
    5.5. [Irudiak](#55-irudiak) <br>
 6. [Prototipoa](#6-prototipoa)
 7. [Edukien lizentzia](#7-edukien-lizentzia)
-8. [Erabilgarritasuna eta irisgarritasuna](#8-erabilgarritasunaren-eta-irisgarritasuna)
+8. [Erabilgarritasuna eta irisgarritasuna](#8-erabilgarritasuna-eta-irisgarritasuna)
 9. [Bibliografia eta webgrafia](#9-bibliografia-eta-webgrafia)
 
 <br>
