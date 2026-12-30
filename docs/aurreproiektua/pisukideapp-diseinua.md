@@ -18,8 +18,8 @@
    5.5. [Irudiak](#55-irudiak) <br>
 6. [Prototipoa](#6-prototipoa)
 7. [Edukien lizentzia](#7-edukien-lizentzia)
-8. [Erabilgarritasuna eta irisgarritasuna](#9-erabilgarritasunaren-eta-irisgarritasuna)
-9. [Bibliografia eta webgrafia](#10-bibliografia-eta-webgrafia)
+8. [Erabilgarritasuna eta irisgarritasuna](#8-erabilgarritasunaren-eta-irisgarritasuna)
+9. [Bibliografia eta webgrafia](#9-bibliografia-eta-webgrafia)
 
 <br>
 
@@ -239,9 +239,9 @@ Botoiaren 44px-ko altuera hatzarekin eroso sakatzeko aukeratu da.
 | Ekintza | Ikonoa (Lucide) | Esanahia |
 | :--- | :--- | :--- |
 | **Zeregina gehitu** | `ListPlus` | Zeregin berria |
-| **Gastua gehitu** | `CirclePlus` | Gastu berria |
+| **Gastua gehitu** | `Credit-card-plus` | Gastu berria |
 | **Oharra gehitu** | `FilePlus` | Ohar berria |
-| **Pisukidea gonbidatu** | `UserPlus` | Pisukidea gonbidatu |
+| **Pisukidea gonbidatu** | `User-round-plus` | Pisukidea gonbidatu |
 
 - **Interaktibitatea:**
 
@@ -331,6 +331,8 @@ Nielsenen 10 heuristikoak:
 - Mobile first eta abiadura: botoi handiak, beheko nabigazio barra iraunkorra, irudi arinak (WebP/AVIF) eta 2 segundo azpiko karga.
   
 - Irakurketa-ereduak: informazio garrantzitsuena eta ekintza-deiak toki egokian jarriko dira.
+
+<br>
 
 Emango diren pausoak:
 
