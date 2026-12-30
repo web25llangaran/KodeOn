@@ -10,6 +10,13 @@
    3.1. [Mobila](#31-mobila)<br>
    3.2. [Eskritorioa](#32-eskritorioa)
 4. [Nabigazio mapa](#4-nabigazio-mapa)
+5. [Estilo gida](#5-estilo-gida)     
+   5.1. [Koloreak](#51-koloreak) <br>
+   5.2. [Tipografia](#52-tipografia) <br>
+   5.3. [Ikonoak](#53-ikonoak) <br>
+   5.4. [Botoiak](#54-botoiak) <br>
+   5.5. [Irudiak](#55-irudiak) <br>
+6. [Prototipoa](#6-prototipoa)
 
 
 <br>
@@ -47,7 +54,7 @@ Mobileko krokisa burutzen erabilgarritasuna eta irisgarritasuna izan dira kontut
 
 Mobile krokisak orri nagusia, nire pisua eta zereginak orrientzat:
 
-![Mobile prototipoa, 3 orri](../irudiak/Krokisa/MobilKrokisak.png)
+![Mobile prototipoa, 3 orri](../irudiak/Diseinua/Krokisa/MobilKrokisak.png)
 
 
 
@@ -57,19 +64,87 @@ Eskritorioan pantaila zabalera aprobetxatzen da. Ematen den informazioa errepika
 Orri guztietan goiburu bera definitu da, logoa, menua -hau ez da agertuko erregistrorik gabe- eta erregistro aukerak ezarriz. Footerra ere berdina izango da orri guztietan.
 
 Eskritorio krokisa, hasiera:
-
-![Eskritorio krokisa, hasiera](../irudiak/Krokisa/Eskritorioa-Orrinagusia.png)
+Eskritorioa-Zereginakorria
+![Eskritorio krokisa, hasiera](../irudiak/Diseinua/Krokisa/Eskritorioa-Orrinagusia.png)
 
 Eskritorio krokisa, nire pisua orria:
 
-![Eskritorio krokisa, nire pisua](../irudiak/Krokisa/Eskritorioa-Nirepisuaorria.png)
+![Eskritorio krokisa, nire pisua](../irudiak/Diseinua/Krokisa/Eskritorioa-Nirepisuaorria.png)
 
 Eskritorio krokisa, zereginak:
 
-![Eskritorio krokisa, zereginak](../irudiak/Krokisa/Eskritorioa-Zereginakorria.png)
+![Eskritorio krokisa, zereginak](../irudiak/Diseinua/Krokisa/Eskritorioa-Zereginakorria.png)
 
 <br>
 
 ## 4. Nabigazio mapa
 
+Web app-ak zazpi orri nagusi izango ditu: Hasiera, nire pisua, zereginak, gastuak, zorrak, iragarkiak eta oharrak orriak. Hauetaz gain, erregistro orria, eta lau puntu nagusien -zereginak, gastuak, iragazkiak eta oharrak- CRUD-ak jasotzen direneko orriak ere.
+Hauek hiru mailatan banatuko dira:
 
+1. Maila: Hasiera orria.
+2. Maila: Nire pisua, zereginak, gastuak, zorrak, iragarkiak eta oharrak.
+3. Maila: puntu nagusien CRUD-ak.
+
+Webgunearen antolaketa eta nabigazioaren parte garrantzitsuena definitu da ondorengo irudian:
+
+![Nabigazio mapa](../irudiak/Diseinua/NabigazioMapa.png)
+
+Irudian adierazitako loturez gain kontutan izan behar dira eman daitezkeen lotura (nabigazio) horizontal guztiak, web app-ko goiburuan dagoen menuaren bidez.
+
+<br>
+
+## 5. Estilo gida
+
+Estilo gida honetan, **pixukideapp**, pisu partekatu baten kudeaketa integralerako plataforma burutzeko jarraituko diren diseinu arau eta gomendioak jaso dira.
+Web app honetan ezer aportatu nahi bada edo inplementazioan parte hartuko bada, bertan zehaztutako jarraibideak zehatz mehatz bete behar dira.
+
+Estiloaren oinarria: **garbia, minimalista, gaztea baina serioa, hondo zuri askorekin.**
+
+### 5.1. Koloreak<br>
+
+Pisu bat partekatzeak dirua, etxeko lanak eta ohiturak partekatzea esan nahi du, eta horrek tirabirak sor ditzake. Horregatik, pisukideapp-en koloreek giro atsegina eta orekatua helarazi nahi dute, gaiak lasai eta argi kudeatzeko. Bi kolorek ematen diote izaera aplikazioari: horiak eta berdeak.
+
+**Horia** da markaren kolorea. Kolore beroen artean distiratsuena eta energia gehien ematen duena da: alaitasuna, berotasuna eta zoriontasuna iradokitzen ditu. Ekintza nagusietan erabiltzen da, etxeko kudeaketa zama gisa baino gehiago elkarrekin egiten den zerbait bezala aurkezteko.
+
+**Berdea** da bigarren mailako kolorea. Lasaigarria, orekatua eta freskagarria da: egonkortasuna eta harmonia adierazten ditu. Zeregin bat eginda edo gastu bat ordainduta dagoenean agertzen da, pisuko kontuak orekan daudela erakusteko.
+
+Bi kolore horiek indarra izan dezaten, gainerakoa neutroa da: zuriak garbitasuna eta argitasuna ematen ditu, eta tintak seriotasuna eta konfiantza.
+
+| Funtzioa | Kolorea | Hex kodea | Sentsazioa | Helburua |
+| :--- | :--- | :----: | :--- | :--- |
+| **Kolore nagusia** | Horia | #FFC145 | Alaitasuna, berotasuna, energia eta zoriontasuna | Marka eta ekintza nagusiak: logoa, botoi nagusiak, ikono nabarmenak eta azpimarrak |
+| **Bigarren mailako kolorea** | Berdea | #2EDC9A | Lasaitasuna, oreka, egonkortasuna eta harmonia | Ondo dagoena adieraztea: «Eginda», «Ordainduta» |
+| **Atzeko plano nagusia** | Zuria | #FFFFFF | Garbitasuna, argitasuna eta ordena | Orriak, txartelak eta formularioak |
+| **Testua eta egitura** | Tinta | #14192E | Seriotasuna, konfiantza eta sendotasuna | Testuak, ertzak eta ekintza suntsitzaileak |
+| **Bigarren mailako testua** | Grisa | #5B6178 | Diskrezioa | Informazio osagarria: datak, egileak, azalpenak |
+| **Bigarren mailako atzeko planoa** | Gris argia | #F5F6FA | Arintasuna eta lasaitasuna | Atalak bereiztea: panelak, oina eta ikono-kutxak |
+| **Banda nabarmenak** | Hori argia | #FFFCF5 | Goxotasuna eta hurbiltasuna | Arreta leunki erakartzea: iragarkiak eta azken oharrak |
+| **Banda nabarmenen ertza** | Hori argiaren ertza | #EADBC0 | Berotasun leuna | Hori argiko banden ertza eta barruko marrak |
+| **Errorea** | Gorria | #C62F3B | Alerta eta premia | Errore- eta blokeo-mezuak bakarrik. Ez da botoietan erabiliko |
+| **Txartelen ertza** | Ertz-grisa | #E3E5EC | Ordena, argitasuna eta zehaztasuna | Txartelen ertzak eta zerrendetako bereizleak |
+| **Eremuen ertza** | Eremu-grisa | #858BA0 | Ordena, argitasuna eta zehaztasuna | Formularioetan non idatzi behar den erakustea |
+
+![pisukideapp-en kolore-paleta: bost kolore nagusi eta sei osagarri](../irudiak/Diseinua/EstiloGidaKOLOREAK.png)
+
+Paleta [Realtime Colors](https://www.realtimecolors.com/?colors=14192e-ffffff-ffc145-2edc9a-5b6178&fonts=Figtree-Figtree) tresnan probatu da, koloreek webgune batean elkarrekin nola funtzionatzen duten ikusteko:
+
+![Paleta Realtime Colors tresnan aplikatuta](../irudiak/Diseinua/EstiloGidaKoloreakRealtimeColors.png)
+
+**Erabiltzeko irizpideak:**
+
+- Horiaren eta berdearen gainean, testua beti tinta kolorekoa izango da (#14192E).
+- Horia eta berdea ez dira inoiz testurako erabiliko hondo argien gainean.
+- Egoera bat ez da kolorearekin bakarrik adieraziko: testua ere izango du beti.
+
+**Kontrastea (WCAG 2.2, AA maila: gutxienez 4,5:1):**
+
+| Testua | Atzealdea | Kontrastea |
+| :--- | :--- | :----: |
+| Tinta | Zuria | 17,4:1 |
+| Tinta | Gris argia | 16,1:1 |
+| Tinta | Horia | 10,7:1 |
+| Tinta | Berdea | 9,8:1 |
+| Grisa | Zuria | 6,1:1 |
+| Grisa | Gris argia | 5,7:1 |
+| Gorria | Zuria | 5,4:1 |
