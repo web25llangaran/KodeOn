@@ -129,8 +129,6 @@ Bi kolore horiek indarra izan dezaten, gainerakoa neutroa da: zuriak garbitasuna
 
 ![pisukideapp-en kolore-paleta: bost kolore nagusi eta sei osagarri](../irudiak/Diseinua/EstiloGidaKOLOREAK.png)
 
-Paleta [Realtime Colors](https://www.realtimecolors.com/?colors=14192e-ffffff-ffc145-2edc9a-5b6178&fonts=Figtree-Figtree) tresnan probatu da, koloreek webgune batean elkarrekin nola funtzionatzen duten ikusteko:
-
 ![Paleta Realtime Colors tresnan aplikatuta](../irudiak/Diseinua/EstiloGidaKoloreakRealtimeColors.png)
 
 **Erabiltzeko irizpideak:**
@@ -365,6 +363,8 @@ Emango diren pausoak:
    - Multimedia eta mugimendua.
 
    - Hizkuntza, ARIA, egoerak.
+
+- Proiektu amaieran Irisgarritasuna (RD 1112/2018) eta SEO auditoria burutuko da, WCAG-EM metodoa erabiliz.
   
 - Hobekuntzak eta berriz probatzea: emaitzen arabera diseinua doitu eta aldaketak berrikusi.
 
