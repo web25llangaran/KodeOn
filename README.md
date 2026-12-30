@@ -51,6 +51,8 @@ Helburua, pisu partekatu baten kudeaketa integralerako plataforma bakar eta bate
 
 ## 5. Esteka azkarrak
 
+- Pisukideapp Web app-aren prototipoa: [Figma prototipoa](https://www.figma.com/make/paVRaVaLae6bxmMRm9jpJt/Pisukideapp-Diseinua?p=f&t=L1BIk3Hxt3uOYyCb-0)
+
 <br>
 
 ## 6. Dokumentazioa

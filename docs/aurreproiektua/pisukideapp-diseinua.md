@@ -1,4 +1,4 @@
-# pisukideapp
+# pisukideapp Diseinua
 
 <br>
 
@@ -304,33 +304,33 @@ Edukien lizentziari dagokionez, ondorengo lerrotan jasota geratzen da erabiliko 
 
 ISO 9241-11: efikazia (partekatutako pisuen kudeaketa garbia, etxeko lanak banatu eta erregistratu, baita gastuen kudeaketa fidagarri eta samurra), efizientzia (klik eta esfortzu gutxi) eta gogobetetasuna (esperientzia positiboa).
 
-**Nielsenen 10 heuristikoak:**
+- Nielsenen 10 heuristikoak:
 
-- Egoeraren ikusgarritasuna: Zeregin eta gastu bakoitzak bere egoera erakutxiko du; eginda/egiteko, ordainduta/ordaindu gabe, ...
+   - Egoeraren ikusgarritasuna: Zeregin eta gastu bakoitzak bere egoera erakutxiko du; eginda/egiteko, ordainduta/ordaindu gabe, ...
 
-- Hizkuntza ulergarria: Hitz teknikoak ekidin eta egunerokoak erabiliko dira: Nire pisua, zorrak, pisura batu, ...
+   - Hizkuntza ulergarria: Hitz teknikoak ekidin eta egunerokoak erabiliko dira: Nire pisua, zorrak, pisura batu, ...
 
-- Kontrola eta askatasuna: Zeregin bat editatu edo ezabatzean Utzi botoia, ....
+   - Kontrola eta askatasuna: Zeregin bat editatu edo ezabatzean Utzi botoia, ....
 
-- Koherentzia: Botoi horiak ekintza nagusia adieraziko du beti («Sartu», «Gorde aldaketak»), arkatza beti editatzeko da, ...
+   - Koherentzia: Botoi horiak ekintza nagusia adieraziko du beti («Sartu», «Gorde aldaketak»), arkatza beti editatzeko da, ...
 
-- Erabilera malgutasuna: Azken oharrak Nire pisua orrian egongo dira, beste orrira joan beharrik gabe ...
+   - Erabilera malgutasuna: Azken oharrak Nire pisua orrian egongo dira, beste orrira joan beharrik gabe ...
 
-- Erroreen prebentzioa: Ezabatu aurretik, baieztapena eskatuko da, formularioek «(aukerakoa)» eta «Gutxienez 8 karaktere» adierazten dute, ...
+   - Erroreen prebentzioa: Ezabatu aurretik, baieztapena eskatuko da, formularioek «(aukerakoa)» eta «Gutxienez 8 karaktere» adierazten dute, ...
 
-- Menuak ikusgai: Sei atal nagusiak beti ikusgai egongo dira goiburuan. Erabiltzaileak ez du gogoratu beharko non dagoen gauza bakoitza.
+   - Menuak ikusgai: Sei atal nagusiak beti ikusgai egongo dira goiburuan. Erabiltzaileak ez du gogoratu beharko non dagoen gauza bakoitza.
 
-- Diseinu minimalista: Hondo zuria, hori gutxi eta helburu batekin, eta txartel bakoitzean beharrezko informazioa bakarrik, ...
+   - Diseinu minimalista: Hondo zuria, hori gutxi eta helburu batekin, eta txartel bakoitzean beharrezko informazioa bakarrik, ...
 
-- Akatsen konponbidea: Zorrak dituenak pisutik irten nahi badu, mezuak arazoa eta irtenbidea emango dizkio: «Pisutik irten aurretik, kitatu zorrak bi noranzkoetan».
+   - Akatsen konponbidea: Zorrak dituenak pisutik irten nahi badu, mezuak arazoa eta irtenbidea emango dizkio: «Pisutik irten aurretik, kitatu zorrak bi noranzkoetan».
 
-   Gaur egunera egokitzeko ere kontutan izan dira:
+- Gaur egunera egokitzeko ere kontutan izan dira:
    
-- Irisgarritasuna: alt testuak, aria-label atributuak, kontraste nahikoa eta teklatuarekin nabigatzeko aukera.
-  
-- Mobile first eta abiadura: botoi handiak, beheko nabigazio barra iraunkorra, irudi arinak (WebP/AVIF) eta 2 segundo azpiko karga.
-  
-- Irakurketa-ereduak: informazio garrantzitsuena eta ekintza-deiak toki egokian jarriko dira.
+   - Irisgarritasuna: alt testuak, aria-label atributuak, kontraste nahikoa eta teklatuarekin nabigatzeko aukera.
+   
+   - Mobile first eta abiadura: botoi handiak, beheko nabigazio barra iraunkorra, irudi arinak (WebP/AVIF) eta 2 segundo azpiko karga.
+   
+   - Irakurketa-ereduak: informazio garrantzitsuena eta ekintza-deiak toki egokian jarriko dira.
 
 **Emango diren pausoak:**
 

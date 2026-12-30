@@ -1,0 +1,61 @@
+# Datu Basea
+
+<br>
+
+## Aurkibidea
+
+1. [Sarrera](#1-sarrera)
+2. [MySQL - pisukideapp](#2-mysql---pisukideapp)
+3. [PostgreSQL - Odoo](#3-postgresql---odoo)
+
+<br>
+
+## 1. Sarrera
+Dokumentu honetan, pisukideapp web app-a eta Odoo plataformaren arteko integrazio eta funtzionamendu egokirako, beharrezko diren datu baseen diseinua jaso da.
+<br>
+Bi datu base ezberdin erabiliko dira:
+
+- Pisukideapp web app-a MySQL datubaseaz arituko da lanean.
+
+- Odoo plataforma PostgreSQL, datubaseaz, defektuz erabiltzen duena. Hau egokitu egingo da proiektu honen beharretara.
+
+<br>
+
+## 2. MySQL - pisukideapp
+Datu base hau hutsetik sortuko da, pisukideapp webgunearen behar berezietarako diseinatuz.
+
+Diseinu honetan kontuan izango da Odoo app-a PostgreSQL datu baseaz elkarlanean arituko dela. Hori dela datu baseko entitateek (taulaek) hainbat atributu bereziren beharra izango dute:
+
+- Egoera
+
+- Odoo-id
+
+<br>
+
+Urrengo irudian pisukideapp-ko db-aren entitate erlazio eredua definitu da: 
+
+![Pisukideapp - DB - Entitate erlazio eredua](../irudiak/DB/pisukideapp-EntitateErlazioEredua.png)
+
+<br>
+
+Honetan oinarrituz ondorengo eredu relazionala sortu da:
+
+![Pisukideapp - DB - Eredu relazionala](../irudiak/DB/pisukideapp-EreduRelazionala.png)
+
+<br>
+
+## 3. PostgreSQL - Odoo
+
+Pisukideapp-eko datu basea ez bezala, PostgreSQL datubasea ez da hutsetik hasiko, nahiz eta erregistroak hutsik egon Odoo plataformara egokitutako hainbat taula izango ditu dagoeneko. Eta gure lana hau egokitzea izan da elkarlan egoki bat emateko bi app-en artean.
+
+Horretarako, adibidez, postgreSQL-eko taula bat egokitu behar izan da: res.partner (kontaktuena). Baita berriak sortu ere, dagokien modeloekin. Detailez definitzen dira diseinu hauek urrengo irudietan.
+
+Odoo plataforman, elkar lanerako sortuko diren moduloak definitzen direneko irudia:
+
+![Odoo moduloak](../irudiak/DB/OdooModuloak.png)
+
+<br>
+
+Honetan oinarrituz ondorengo modeloak sortu dira modulo horiekin lanean aritzeko:
+
+![Odoo modeloak](../irudiak/DB/OdooModeloak.png)
