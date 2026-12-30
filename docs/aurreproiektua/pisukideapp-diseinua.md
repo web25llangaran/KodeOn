@@ -300,11 +300,11 @@ Edukien lizentziari dagokionez, ondorengo lerrotan jasota geratzen da erabiliko 
 
    Pisukideapp web app-a garatzean erabilgarritasuna ardatz nagusietako bat izango da, erabiltzaile-profil anitza (gazteak eta weberako ohitura gutxiko pertsona helduak) kontuan hartuta.
 
-Kontuan hartu beharrekoak:
+**Kontuan hartu beharrekoak:**
 
 ISO 9241-11: efikazia (partekatutako pisuen kudeaketa garbia, etxeko lanak banatu eta erregistratu, baita gastuen kudeaketa fidagarri eta samurra), efizientzia (klik eta esfortzu gutxi) eta gogobetetasuna (esperientzia positiboa).
 
-Nielsenen 10 heuristikoak: 
+**Nielsenen 10 heuristikoak:**
 
 - Egoeraren ikusgarritasuna: Zeregin eta gastu bakoitzak bere egoera erakutxiko du; eginda/egiteko, ordainduta/ordaindu gabe, ...
 
@@ -332,9 +332,7 @@ Nielsenen 10 heuristikoak:
   
 - Irakurketa-ereduak: informazio garrantzitsuena eta ekintza-deiak toki egokian jarriko dira.
 
-<br>
-
-Emango diren pausoak:
+**Emango diren pausoak:**
 
 - Analisi heuristikoa: prototipoa Nielsenen 10 printzipioen arabera berrikusi, eta aurkitutako arazoak zuzendu.
   
@@ -374,9 +372,7 @@ Emango diren pausoak:
 
 ## 9. Bibliografia eta webgrafia
 
-Pisukideapp webgunearen diseinua burutzerako orduan, ondorengo iturriak kontsultatu dira:
-
-- Erabilgarritasuna, diseinu-printzipioak, irisgarritasuna, estilo-gida, tipografia eta baliabide teknikoak:
+Pisukideapp webgunearen diseinua burutzerako orduan, ondorengo iturriak erabili dira, erabilgarritasuna, diseinu-printzipioak, irisgarritasuna, estilo-gida, tipografia eta baliabide teknikoak kontsultatzeko:
 
    - Miguel Altuna Lanbide Heziketa (2026-2027) ikasmateriala.
    - Tipografia: [Google Fonts](https://fonts.google.com/)
