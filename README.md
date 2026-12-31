@@ -59,5 +59,6 @@ Helburua, pisu partekatu baten kudeaketa integralerako plataforma bakar eta bate
 | Dokumentua | Edukia | Egoera |
 |------------|--------|-------|
 | [Datu-basea](docs/aurreproiektua/datu_basea.md) | Pisukideapp eta Odooko DBen diseinua | Eginda |
+| [Erabiltzaile eta baimenak](docs/aurreproiektua/erabiltzaile-baimenak.md) | App-ko erabiltzaile, rol eta baimenak | Eginda |
 | [Pisukideapp diseinua](docs/aurreproiektua/pisukideapp-diseinua.md) | Pisukideapp web app-aren diseinua | Eginda |
 
