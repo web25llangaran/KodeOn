@@ -1,74 +1,66 @@
-# Datu Basea
+# Erabiltzaile eta baimenak
 
 <br>
 
 ## Aurkibidea
 
 1. [Sarrera](#1-sarrera)
-2. [MySQL - pisukideapp](#2-mysql---pisukideapp)
-3. [PostgreSQL - Odoo](#3-postgresql---odoo)
+2. [Pisukideapp - erabiltzileak eta baimenak](#2-pisukideapp---erabiltzileak-eta-baimenak)
+3. [Odoo - erabiltzaileak eta baimenak](#3-odoo---erabiltzaileak-eta-baimenak)
 4. [Ondorioa](#4-ondorioa)
 
 <br>
 
 ## 1. Sarrera
-Dokumentu honetan, pisukideapp web app-a eta Odoo plataformaren arteko integrazio eta funtzionamendu egokirako, beharrezko diren datu baseen diseinua jaso da.
+Dokumentu honetan, pisukideapp web app-a eta Odoo plataforman arituko diren erabiltzaileak, hauen rolak eta baimenak deskribatuko dira.
 <br>
-Bi datu base ezberdin erabiliko dira:
+Bi erabiltzaile multzo desberdindu behar dira proiektu honetan:
 
-- Pisukideapp web app-a MySQL datubaseaz arituko da lanean.
+- Pisukideapp web app-ko erabiltzaileak: Pisuaren eguneroko kudeaketaz arduratuko da, pisuko zereginak, gastuak, ...
 
-- Odoo plataforma PostgreSQL, datubaseaz, defektuz erabiltzen duena. Hau egokitu egingo da proiektu honen beharretara.
-
-<br>
-
-## 2. MySQL - pisukideapp
-Datu base hau hutsetik sortuko da, pisukideapp webgunearen behar berezietarako diseinatuz.
-
-Diseinu honetan kontuan izango da Odoo app-a PostgreSQL datu baseaz elkarlanean arituko dela. Hori dela datu baseko entitateek (taulaek) hainbat atributu bereziren beharra izango dute:
-
-- Egoera
-
-- Odoo-id
+- Odoo plataformako erabiltzaileak: App-aren kudeaketa nagusia.
 
 <br>
-
-Urrengo irudian pisukideapp-ko db-aren entitate erlazio eredua definitu da: 
-
-![Pisukideapp - DB - Entitate erlazio eredua](../irudiak/DB/pisukideapp-EntitateErlazioEredua.png)
-
-<br>
-
-Honetan oinarrituz ondorengo eredu relazionala sortu da:
-
-![Pisukideapp - DB - Eredu relazionala](../irudiak/DB/pisukideapp-EreduRelazionala.png)
-
-<br>
-
-## 3. PostgreSQL - Odoo
-Pisukideapp-eko datu basea ez bezala, PostgreSQL datubasea ez da hutsetik hasiko, nahiz eta erregistroak hutsik egon Odoo plataformara egokitutako hainbat taula izango ditu dagoeneko. Eta burutu beharreko lana, hau egokitzea izan da, elkarlan egoki bat emateko bi app-en artean.
-
-Horretarako, adibidez, postgreSQL-eko taula bat egokitu behar izan da, res.partner (kontaktuena), atributu hauek gehituz: pisua_id, rola, pidukidea_da. Baita modulo berriak sortu ere, dagokien modeloekin (datu basean taulak bezela funtzionatuko dutenak).
-
-Detailez definitzen dira diseinu hauek urrengo irudietan.
-
-Odoo plataforman, elkar lanerako sortuko diren moduloak definitzen direneko irudia:
-
-![Odoo moduloak](../irudiak/DB/OdooModuloak.png)
-
-<br>
-
-Honetan oinarrituz ondorengo modeloak sortu dira modulo horiekin lanean aritzeko:
-
-![Odoo modeloak](../irudiak/DB/OdooModeloak.png)
-
-<br>
-
-## 4. Ondorioa
-Beraz bi datu base ezberdinekin arituko gara lanean. Bakoitza bere ezaugarri taula eta atributuekin. Baina, odoo_id eta egoera bezalako atributu eta garapen egoki bateaz, datuen konsistentzia eta segurtasuna bermatuko dira.
 
 Atzealde operatiboan Odoo integratuko da. Odoo-k jasoko du informazio guztia. Aplikazioa erabili nahi duten erabiltzaileak pisukideapp web app-an arituko dira, ez dute Odoo-ko plataformara sarbiderik izango, nahiz eta hemen jasota egongo diren kontaktu gisa.
 
+<br>
+
+## 2. Pisukideapp - erabiltzileak eta baimenak
+Beraz, aurrez adierazi bezala, erabiltzaile hau egunerokotasunean bere pisuaren kudeaketaz arduratuko da pisukideapp web app-an.
+
+Erabiltzaile honek bi rol ezberdin izango ditu:
+
+- Arduraduna: Pisuaren ardura izango du web app-an.
+
+- Kidea: Pisuko kide soil bat izango da web app-an.
+
+<br>
+
+Rola pisuan sartzean hartzen da, ez izena ematean: pisua sortzen duena **arduraduna** da, eta kodearekin batzen dena, **kidea**.
+
+Baimenak, ondorengoa kontuan izanik: Beti norberaren pisuaren barruan (beste pisuetako daturik ez da inoiz ikusten).
+
+| Zer | Arduraduna | Kidea |
+|---|---|---|
+| Pisua | Sortu, ikusi, aldatu | Ikusi |
+| Kideak | Ikusi, pisutik atera | Ikusi |
+| Zereginak | Dena, edozein kiderenak | Guztiak ikusi. Bereak sortu, aldatu eta eginda markatu. Ezin du ezabatu.<br>`user_id=null` denean, aldatu bere izenean jartzeko. |
+| Gastuak | Dena, edozein kiderenak | Guztiak ikusi. Bereak sortu, aldatu eta kendu.<br>`user_id=null` denean, aldatu bere izenean jartzeko. |
+| Zorrak | Ikusi. Berari zor zaizkionak itxi | Ikusi. Berari zor zaizkionak itxi |
+| Iragarkiak | Sortu, aldatu, kendu | Ikusi |
+| Oharrak (aukerakoa) | Dena | Guztiak ikusi. Bereak sortu, aldatu eta kendu |
+
+**«Bereak» zer den:**
+
+- **Zereginetan:** berari esleituta daudenak.
+- **Gastuetan:** berak ordaindutakoak.
+- **Oharretan:** berak idatzitakoak.
+
+
+<br>
+
+## 3. Odoo - erabiltzaileak eta baimenak
 Odoo plataforman aldiz bi erabiltzaile sortu beharko dira: **KodeOn** eta **Laravel API**.  **admin** berezkoa da, eta bisitariak (odooko web orria ikusteko) ez du kontu beharrik.
 
 | Nor | Sortu? | Nola sartzen da | Zertarako |
@@ -93,3 +85,5 @@ Baimenak taldeei emango zaizkie, eta erabiltzailea taldean sartzen da. Bi taldea
 | `pisukide.oharra` | Ikusi, sortu, aldatu | Ikusi, sortu, aldatu | — |
 
 
+## 4. Ondorioa
+Erabiltzaile multzo ezberdin definitu dira, Odoo-ko erabiltzaileak eta pisukideapp-ko ereabiltzaileak. Eta hauek, aldi berean rol ezberdinak izango dituzte.

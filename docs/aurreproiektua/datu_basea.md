@@ -14,7 +14,7 @@
 ## 1. Sarrera
 Dokumentu honetan, pisukideapp web app-a eta Odoo plataformaren arteko integrazio eta funtzionamendu egokirako, beharrezko diren datu baseen diseinua jaso da.
 <br>
-Bi datu base ezberdin erabiliko dira:
+Bi datu base ezberdin erabiliko dira, hauek Odoo-ren JSON-2 API-ren bitartez erlazionatuko direlarik:
 
 - Pisukideapp web app-a MySQL datubaseaz arituko da lanean.
 
