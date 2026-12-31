@@ -86,4 +86,4 @@ Baimenak taldeei emango zaizkie, eta erabiltzailea taldean sartzen da. Bi taldea
 
 
 ## 4. Ondorioa
-Erabiltzaile multzo ezberdin definitu dira, Odoo-ko erabiltzaileak eta pisukideapp-ko ereabiltzaileak. Eta hauek, aldi berean rol ezberdinak izango dituzte.
+Bi erabiltzaile multzo ezberdin definitu dira, Odoo-ko erabiltzaileak eta pisukideapp-ko ereabiltzaileak. Eta hauek, aldi berean rol ezberdinak izango dituzte.
